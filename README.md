@@ -1,6 +1,3 @@
-Project Link:
-https://rwan1122.github.io/e-commerce_ass1/
-
 # Furniture Brand — Bootstrap Landing Page
 
 A furniture store landing page with a working product search, built with Bootstrap 5 and vanilla JavaScript.
